@@ -1,0 +1,6 @@
+/*
+!/app/
+!/composer.json
+!/composer.lock
+!/.gitignore
+/app/etc/env.php
