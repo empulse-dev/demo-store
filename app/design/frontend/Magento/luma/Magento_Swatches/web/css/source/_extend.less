@@ -1,0 +1,26 @@
+& when (@media-common = true) {
+    .swatch-option {
+        width:32px;
+        height:32px;
+        min-width:32px;
+        border-radius:50%;
+        box-sizing:border-box;
+        padding:0;
+        border:1px solid #dadada;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        font-size:12px;
+        line-height:1;
+        overflow:visible;
+    }
+
+    .swatch-option.text {
+        background:#fff;
+        color:#333;
+    }
+
+    .swatch-option.selected {
+        box-shadow:0 0 0 2px #fff,0 0 0 3px #1979c3;
+    }
+}
