@@ -1,3 +1,55 @@
 #product-addtocart-button {
     border-radius: 24px;
 }
+
+// Minimal product cards on category listings.
+.catalog-category-view {
+    .products-grid {
+        .product-item {
+            margin-bottom: 24px;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        .product-item-info,
+        .product-item-info:hover,
+        .product-item-info.active {
+            border: 0;
+            box-shadow: none;
+            background: transparent;
+            margin: 0;
+            padding: 8px;
+            max-width: none;
+            width: 100%;
+        }
+
+        .product-item-name,
+        .product-item-name a {
+            color: #555;
+            font-weight: 400;
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        .price {
+            color: #555;
+            font-weight: 400;
+        }
+    }
+}
+
+@media (min-width: 640px) {
+    .catalog-category-view .products-grid .product-item-info .product-item-inner {
+        display: none;
+    }
+    .catalog-category-view .products-grid .product-item-info:hover .product-item-inner,
+    .catalog-category-view .products-grid .product-item-info.active .product-item-inner {
+        display: block;
+    }
+}
+
+@media (max-width: 1024px) {
+    .catalog-category-view .products-grid .product-item-info .product-item-inner {
+        display: block;
+    }
+}
