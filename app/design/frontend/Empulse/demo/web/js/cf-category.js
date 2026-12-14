@@ -15,7 +15,10 @@ define(['jquery', 'domReady!'], function ($) {
     }
 
     var sidebar = $('.sidebar.sidebar-main');
-    var toolbar = $('.column.main > .toolbar-products').first();
+    var toolbars = $('.column.main > .toolbar-products');
+    var toolbar = toolbars.first().addClass('cf-toolbar');
+
+    toolbars.last().not(toolbar).addClass('cf-toolbar-bottom');
 
     if (!sidebar.length || !toolbar.length) {
         return;
@@ -40,7 +43,7 @@ define(['jquery', 'domReady!'], function ($) {
             toggle(false);
         }));
 
-    sidebar.prepend(head);
+    sidebar.addClass('cf-drawer').prepend(head).appendTo(body);
     body.append($('<div class="cf-scrim"></div>').on('click', function () {
         toggle(false);
     }));

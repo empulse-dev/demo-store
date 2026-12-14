@@ -54,12 +54,13 @@
 
         .cf-count {
             position: relative;
-            top: -.5em;
-            margin-left: .25em;
+            top: .3em;
+            margin-left: .2em;
             font-size: .18em;
             font-weight: 600;
             letter-spacing: 0;
-            vertical-align: baseline;
+            line-height: 1;
+            vertical-align: top;
         }
     }
 
@@ -73,7 +74,7 @@
         display: none;
     }
 
-    .catalog-category-view .column.main > .toolbar-products:first-of-type {
+    .catalog-category-view .toolbar-products.cf-toolbar {
         display: flex;
         align-items: center;
         justify-content: flex-start;
@@ -113,8 +114,8 @@
         }
     }
 
-    .catalog-category-view .column.main > .toolbar-products:last-of-type .toolbar-sorter,
-    .catalog-category-view .column.main > .toolbar-products:last-of-type .modes {
+    .catalog-category-view .toolbar-products.cf-toolbar-bottom .toolbar-sorter,
+    .catalog-category-view .toolbar-products.cf-toolbar-bottom .modes {
         display: none;
     }
 
@@ -146,7 +147,7 @@
         }
     }
 
-    .catalog-category-view .sidebar.sidebar-main {
+    .catalog-category-view .sidebar.sidebar-main.cf-drawer {
         position: fixed !important;
         top: 0;
         right: 0;
@@ -164,7 +165,7 @@
         transition: transform .3s ease, visibility .3s;
     }
 
-    .cf-filters-open .sidebar.sidebar-main {
+    .cf-filters-open .sidebar.sidebar-main.cf-drawer {
         visibility: visible;
         transform: none;
         box-shadow: -20px 0 40px rgba(32, 33, 36, .12);
@@ -197,7 +198,7 @@
         }
     }
 
-    .catalog-category-view .sidebar-main .block.filter {
+    .catalog-category-view .cf-drawer .block.filter {
         margin: 0;
 
         .filter-title,
@@ -253,7 +254,7 @@
         line-height: .82;
     }
 
-    .catalog-category-view .column.main > .toolbar-products:first-of-type {
+    .catalog-category-view .toolbar-products.cf-toolbar {
         position: absolute;
         top: 0;
         right: @layout-indent__width;
