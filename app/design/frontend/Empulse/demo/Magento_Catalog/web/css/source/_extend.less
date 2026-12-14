@@ -60,6 +60,11 @@
         max-width: 240px;
     }
 
+    .catalog-category-view .products-grid .product-image-wrapper {
+        z-index: auto !important;
+        background: transparent;
+    }
+
     .catalog-category-view .products-grid .product-image-photo {
         mix-blend-mode: multiply;
     }
@@ -118,10 +123,10 @@
     }
 
     .catalog-category-view .products-grid .swatch-option.text {
-        min-width: 36px;
+        min-width: 30px;
         height: 30px;
-        margin: 0 6px 6px 0;
-        padding: 0 8px;
+        margin: 0 4px 6px 0;
+        padding: 0 6px;
         border: 0;
         border-radius: 999px;
         background: #ffffff;
@@ -250,7 +255,8 @@
     }
 
     .catalog-category-view .products-grid .product-item:first-child .product-image-container {
-        max-width: 320px;
+        width: 340px !important;
+        max-width: 100%;
     }
 
     .catalog-category-view .products-grid .product-item:first-child .product-item-details {
