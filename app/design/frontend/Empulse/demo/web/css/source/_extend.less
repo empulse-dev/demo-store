@@ -154,8 +154,10 @@
         bottom: 0;
         z-index: 1001;
         float: none;
+        left: auto;
+        box-sizing: border-box;
         width: 420px !important;
-        max-width: 100%;
+        max-width: 100vw !important;
         margin: 0;
         padding: 22px 24px 40px !important;
         overflow-y: auto;
@@ -256,8 +258,8 @@
 
     .catalog-category-view .toolbar-products.cf-toolbar {
         position: absolute;
-        top: 0;
-        right: @layout-indent__width;
+        top: -184px;
+        right: 0;
         z-index: 5;
         margin: 0;
         height: 160px;
