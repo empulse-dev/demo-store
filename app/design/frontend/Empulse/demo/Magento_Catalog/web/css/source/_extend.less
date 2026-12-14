@@ -1,3 +1,65 @@
 #product-addtocart-button {
     border-radius: 24px;
 }
+
+// Category product cards: keep the existing Magento product content and actions.
+& when (@media-common = true) {
+    .catalog-category-view .products-grid .product-items {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin: 0;
+    }
+
+    .catalog-category-view .products-grid .product-item {
+        float: none;
+        width: auto;
+        margin: 0;
+        min-width: 0;
+    }
+
+    .catalog-category-view .products-grid .product-item-info {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 14px;
+        border: 0;
+        border-radius: 30px;
+        background: #f2f2f0;
+        box-sizing: border-box;
+    }
+
+    .catalog-category-view .products-grid .product-item-photo {
+        display: block;
+        width: 100%;
+        border-radius: 22px;
+        overflow: hidden;
+    }
+
+    .catalog-category-view .products-grid .product-item-photo img { width: 100%; }
+    .catalog-category-view .products-grid .product-item-inner { display: block; }
+    .catalog-category-view .products-grid .product-item-actions { display: flex; }
+    .catalog-category-view .products-grid .action.tocart {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        padding: 0;
+        border-radius: 50%;
+    }
+
+    .catalog-category-view .products-grid .product-item:first-child {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    .catalog-category-view .products-grid .product-item:first-child .product-item-info { background: #f1f1ef; }
+}
+
+@media (min-width: 768px) {
+    .catalog-category-view .products-grid .product-items { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .catalog-category-view .products-grid .product-item:first-child { grid-column: span 2; grid-row: span 2; }
+}
+
+@media (min-width: 1200px) {
+    .catalog-category-view .products-grid .product-items { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
