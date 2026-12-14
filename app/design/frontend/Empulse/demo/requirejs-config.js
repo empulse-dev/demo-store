@@ -1,3 +1,3 @@
 var config = {
-    deps: ['js/cf-tint']
+    deps: ['js/cf-tint', 'js/cf-category']
 };
